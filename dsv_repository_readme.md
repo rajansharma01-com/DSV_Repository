@@ -17,12 +17,6 @@ This repository contains Jupyter/Google Colab notebooks and practice exercises f
 - **`BCSE1593_Data_Wrangling.ipynb`** — Data reshaping, filtering, transformation, and preparation techniques for analysis.
 - **`Iris_dataset.ipynb`** — Exploratory analysis on the Iris dataset (`SepalLengthCm`, `SepalWidthCm`, `PetalLengthCm`, `PetalWidthCm`, `Species`), including summary statistics, distributions, outlier checks, and feature relationships.
 
-## How to Run in Google Colab
-
-1. Open [Google Colab](https://colab.research.google.com/).
-2. Go to **File → Open notebook → GitHub** and enter `rajansharma01-com/DSV_Repository` (or upload a `.ipynb` file directly).
-3. Run cells sequentially or choose **Runtime → Run all**.
-
 ## Standard Tools Used
 - **Python 3**
 - **NumPy** (`np`)
